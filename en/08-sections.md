@@ -118,7 +118,4 @@ You can save the edited section data as CSV.
 1. Select **File > Export Section Data...** (also available from the Sections panel toolbar)
 2. The file is downloaded
 
-The filename has one of the following formats.
-
-- Normal: `{audio filename}.{timestamp}.sections.csv`
-- When opened with work information: `{circle name}-{work number}-{chapter number}.{date}.csv`
+The filename is `{audio filename}.{timestamp}.sections.csv`.

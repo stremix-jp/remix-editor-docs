@@ -6,8 +6,8 @@
 
 ## Where sections come from
 
-- When opened from the CMS, the chapter's section data is already loaded
-- To provide it yourself, load a CSV via **File > Import Section Data...** (the CSV format is in the [Reference](../08-sections.md#csv-file-format))
+- Load a CSV via **File > Import Section Data...** (the CSV format is in the [Reference](../08-sections.md#csv-file-format))
+- You can make a Remix without sections. Writing down the scene boundaries yourself while listening makes the work easier
 
 Once loaded, sections appear as a table in the Sections panel, and their boundaries also appear on the curve editor's time axis.
 

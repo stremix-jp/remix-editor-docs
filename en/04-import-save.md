@@ -2,16 +2,11 @@
 
 remix-editor supports multiple file formats. This chapter gives an overview of loading and saving files.
 
-## The Two Save Systems
+## How to Save
 
-"Saving" in remix-editor has two independent systems.
+Save a Remix with **File > Save Remix...** (Ctrl + Shift + S); it is downloaded as a `.remix.json` file. The same file is what you keep on hand, share, or back up.
 
-| System | Operation | Destination | When to use |
-|--------|-----------|-------------|-------------|
-| **Local save** | File > Save Remix... (Ctrl + Shift + S) | Downloaded as a `.remix.json` file | Keeping a file on hand, sharing, backing up |
-| **Direct save to the CMS** | The floating "Save" button on screen | The CMS (server) | When working via a dedicated URL issued by the CMS |
-
-In addition, there is [Auto-Save](#auto-save), which continuously records your edits in the browser — but that is only a temporary record of your working state, separate from the two "saves" above.
+In addition, there is [Auto-Save](#auto-save), which continuously records your edits in the browser — but that is only a temporary record of your working state, separate from saving to a file.
 
 ## File Menu
 
@@ -203,22 +198,11 @@ Download section data as CSV.
 
 **Filename format**:
 
-| Situation | Filename |
-|-----------|----------|
-| Normal | `sections-{YYYY-MM-DD}.csv` |
-| When work metadata exists | `{circle name}-{3-digit work number}-{3-digit chapter number}.{YYYY-MM-DD}.csv` |
+`{audio filename}.{timestamp}.sections.csv`
 
 Gap sections are not exported.
 
 **Format**: RFC 4180 compliant (proper escaping)
-
-## Direct Save to the CMS
-
-When remix-editor is opened with a URL issued from the CMS or similar (`?token=...&workId=...&chapterId=...`), audio, section data, and Remix data are loaded automatically from the backend. After loading, the parameters are removed from the URL.
-
-Only when the token permissions and the parameter conditions are satisfied, a floating "Save" button — which can be dragged around the screen — appears, allowing the edits to be saved directly to the CMS (backend) (Save / Saving... / Saved / Failed to save). In this case no file download occurs; the data on the server is updated.
-
-When opened without a token, the editor runs in fully local mode and no backend-related UI is shown at all. There is no login feature.
 
 ## Auto-Save
 

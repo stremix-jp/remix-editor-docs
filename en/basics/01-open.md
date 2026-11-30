@@ -21,24 +21,11 @@ remix-editor is a web app that runs in the browser. No installation and no accou
 
 Supported browsers are the latest Chrome / Firefox / Edge / Safari. The editor has many panels, so a PC with a wide screen is recommended.
 
-## Two ways to open it
+Open the editor at [remix-editor.stremix.jp](https://remix-editor.stremix.jp/).
 
-There are two ways to open remix-editor, and which one you use changes how the audio is provided and where your work is saved.
+## Loading audio
 
-| How you open it | Audio & sections | Where it saves |
-|-----------------|------------------|----------------|
-| **From the production management system (CMS)** | The chapter's audio, section data, and any work in progress are **already loaded** | The on-screen "Save" button saves directly to the server |
-| **By opening the URL directly** | You load an audio file yourself | Downloaded as a file |
-
-When opened from the CMS there is nothing to hunt for and load. If the audio waveform and the sections (transcript) are on screen when the editor opens, you are ready.
-
-::: tip
-Everything in this course applies when opened from the CMS as well. The only difference is lesson 9, "Saving".
-:::
-
-## Loading audio yourself
-
-If you opened the URL directly, load an audio file first.
+Once it is open, first load the audio file you want to make a Remix for.
 
 1. **Drag and drop** the audio file anywhere on the app
 2. Or choose **File > Load Audio...** from the menu and pick the file

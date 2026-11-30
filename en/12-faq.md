@@ -27,11 +27,11 @@ No, it's a web application so no installation is needed. Just access the URL in 
 
 ### Q: Is a login required?
 
-No. remix-editor on its own has no login feature; you can start using it right away. Only when it is opened with a dedicated URL from the CMS or similar does it load data from the backend and show a save button.
+No. remix-editor has no login feature; you can start using it right away.
 
 ### Q: Where is data saved?
 
-Data is saved in the browser's LocalStorage and IndexedDB. Edits are always auto-saved even without a "save" action. In local mode, data is never sent to a server.
+Data is saved in the browser's LocalStorage and IndexedDB. Edits are always auto-saved even without a "save" action. Your editing data is never sent to a server.
 
 ## Audio Related
 
@@ -205,7 +205,7 @@ It technically works, but is not recommended due to screen size constraints. PC 
 
 ### Q: Found a bug
 
-Please report on GitHub Issues. Include the following for faster resolution:
+Please let us know via the Stremix [contact form](https://stremix.jp/contact). Include the following for faster resolution:
 - Steps to reproduce
 - Expected behavior
 - Actual behavior
@@ -214,4 +214,4 @@ Please report on GitHub Issues. Include the following for faster resolution:
 
 ### Q: Have a feature request
 
-Please propose on GitHub Issues. Note that not all requests can be accommodated.
+Please let us know via the Stremix [contact form](https://stremix.jp/contact). Note that not all requests can be accommodated.

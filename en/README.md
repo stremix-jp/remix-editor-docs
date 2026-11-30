@@ -16,7 +16,7 @@ A 10-lesson walkthrough in the order you actually work.
 6. [Generating Waveforms](./basics/06-generate.md) - Generating a triangle wave over a range
 7. [Adjusting by Hand](./basics/07-adjust.md) - Placing, moving, resizing selections, numeric editing
 8. [Previewing](./basics/08-preview.md) - Checking on screen and on a device, speed coloring
-9. [Saving](./basics/09-save.md) - Saving directly to the CMS and saving as a file
+9. [Saving](./basics/09-save.md) - Saving as a file
 10. [Basics by Device Type](./basics/10-by-device.md) - Linear, vibrate, rotate, and the flow for finishing one Remix
 
 ## Reference
@@ -27,7 +27,7 @@ Feature-by-feature descriptions. Start from what you want to do.
 |---------------------|---------|
 | Rearrange the screen, or a panel is missing | [Display & Layout](./02-display-layout.md) |
 | Create and configure patterns | [Patterns](./03-patterns.md) |
-| Save and load (local / CMS) | [Import & Save](./04-import-save.md) |
+| Save and load | [Import & Save](./04-import-save.md) |
 | Connect a real device | [Devices](./05-devices.md) |
 | Place points and manipulate curves | [Curve Editor](./06-curve-editor.md) |
 | Fine-tune points numerically | [Properties](./07-properties.md) |
@@ -45,4 +45,4 @@ Feature-by-feature descriptions. Start from what you want to do.
 
 ## Feedback
 
-If you encounter any issues or have suggestions, please report them on GitHub Issues.
+If you encounter any issues or have suggestions, please let us know via the Stremix [contact form](https://stremix.jp/contact).
