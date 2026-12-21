@@ -42,6 +42,8 @@ You can also import from the toolbar of the Sections panel. Dragging and droppin
 
 ![Section Panel](./images/04-section-panel.png)
 
+The Sections panel is not shown at first. It appears at the bottom of the screen when you load section data. If you close it, bring it back with **View > Panels > Sections**.
+
 Imported sections are displayed as a table.
 
 ### What Happens When You Click a Row
@@ -84,7 +86,7 @@ The key that confirms the edit depends on the column type.
 | Single-line text | Enter | — |
 | Multi-line text | Ctrl + Enter or Shift + Enter | Enter |
 
-Cells in `_params` columns have a slider that lets you adjust the intensity intuitively.
+`_params` columns are hidden at first. Turn on "Show Parameter Columns" under **Settings > Sections** to show them. Their cells have a slider that lets you adjust the intensity intuitively.
 
 ## Section Navigation
 

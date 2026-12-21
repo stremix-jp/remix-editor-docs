@@ -16,13 +16,12 @@ The screen is split into three areas from top to bottom.
 
 ## Panels used in production
 
-There are 9 kinds of panels, but the Basics uses these 5. Learn their position in the default layout and their role.
+The Basics uses these 4 panels. Learn their position in the default layout and their role.
 
 | Panel | Default position | Role | Lesson |
 |-------|------------------|------|--------|
 | **Patterns** | Left | The curve for each device. Switch "which device's curve am I drawing" here | 4 |
-| **Curve Editor** | Center | The main editing area for curves. The audio waveform is shown faintly in the background | 6, 7 |
-| **Sections** | Bottom | Checking the transcript, notes, jumping to a scene | 5 |
+| **Curve Editor** | Center | The main editing area for curves. The audio waveform is shown faintly in the background | 3, 5, 6, 7 |
 | **Waveform Generator** | Right | Generate a standard waveform such as a triangle wave over a range in one go | 6 |
 | **Properties** | Right | Edit the time and value of a selected point numerically | 7 |
 

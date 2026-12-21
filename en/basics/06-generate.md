@@ -7,7 +7,7 @@ You can build a curve one point at a time, but for the strokes in an action scen
 ## Steps
 
 1. Make the target pattern active (click it in the Patterns panel)
-2. Select a time range in the curve editor. **Clicking a row in the Sections panel** makes that scene the range. To select by hand, **Shift + drag**
+2. Select a time range in the curve editor. **Shift + drag** from one of the pivots you placed in lesson 5 to the next
 3. Press **W** (or right-click > Generate Waveform...) to open the Waveform Generator panel
 4. Choose **Triangle** as the waveform type and press "Generate". A preview appears on the canvas
 5. Change parameters and the preview updates live
@@ -25,7 +25,7 @@ For a triangle wave, learn these three first. Knowing what each maps to on the c
 | **Frequency** | Number of waves = speed of the motion |
 | **Offset** | Vertical position of the whole wave = height of the motion's center |
 
-Checking "Match frequency to real time" makes frequency mean "waves per second" instead of "waves within the range". **Keep it checked when you want to set the speed in real time, such as one stroke per second**; the speed then stays the same even when the range length changes.
+Checking "Align frequency with real time" makes frequency mean "waves per second" instead of "waves within the range". **Keep it checked when you want to set the speed in real time, such as one stroke per second**; the speed then stays the same even when the range length changes.
 
 Triangle waves also have a "peak position" that changes the ratio of rise to fall. Leave it at the default at first.
 
@@ -42,7 +42,7 @@ Sine, square, random, and triangle (slope) are available. Square is an ON / OFF 
 
 ## What to do in this lesson
 
-Click the sections you noted in lesson 5 as "scenes with motion" one by one and generate a triangle wave over each. Vary amplitude, frequency, and offset per scene and confirm that the depth, speed, and height of the motion visibly differ.
+Select the scenes you decided to give motion in lesson 5 one by one and generate a triangle wave over each. Vary amplitude, frequency, and offset per scene and confirm that the depth, speed, and height of the motion visibly differ.
 
 ## Next
 

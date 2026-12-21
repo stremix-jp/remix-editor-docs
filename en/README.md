@@ -8,11 +8,11 @@ This guide has two parts. If you are new, read the **Basics** from lesson 1 in o
 
 A 10-lesson walkthrough in the order you actually work.
 
-1. [Opening the Editor](./basics/01-open.md) - The two ways to open it and loading audio
-2. [Screen Layout](./basics/02-screen.md) - The 5 panels used in production
+1. [Opening the Editor](./basics/01-open.md) - Opening it in the browser and loading audio
+2. [Screen Layout](./basics/02-screen.md) - The 4 panels used in production
 3. [Playback, Seeking & Zoom](./basics/03-playback.md) - Play, seek, zoom, loop
 4. [Setting Up Patterns](./basics/04-patterns.md) - Adding patterns and the required settings
-5. [Reading Sections](./basics/05-sections.md) - Checking the transcript, jumping to scenes, notes
+5. [Marking Scenes](./basics/05-scenes.md) - Marking boundaries with pivots and selecting a range per scene
 6. [Generating Waveforms](./basics/06-generate.md) - Generating a triangle wave over a range
 7. [Adjusting by Hand](./basics/07-adjust.md) - Placing, moving, resizing selections, numeric editing
 8. [Previewing](./basics/08-preview.md) - Checking on screen and on a device, speed coloring

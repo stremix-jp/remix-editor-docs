@@ -32,10 +32,10 @@ Finally, here is how **pattern settings and waveform building change by device t
 
 Rearranging the course into the order of actual production:
 
-1. Open the editor and confirm the audio and sections are loaded (lesson 1)
+1. Open the editor and load the audio (lesson 1)
 2. Create the needed patterns and set name, preferred device, and preferred actuator. Allow negative values only for rotation (lesson 4)
-3. Listen through while reading the sections and note scenes with motion and the climax (lessons 3 and 5)
-4. Click each scene's section row and generate a triangle wave or similar (lesson 6)
+3. Listen through and place pivots at the scene boundaries (lessons 3 and 5)
+4. Select each scene's range and generate a triangle wave or similar (lessons 5 and 6)
 5. Align motion starts and ends and add intensity changes within scenes (lesson 7)
 6. Play through to check, and clear red segments with speed coloring (lesson 8)
 7. Save (lesson 9)
@@ -44,6 +44,6 @@ Rearranging the course into the order of actual production:
 
 You can now build a Remix. Detailed feature descriptions, the shortcut list, and troubleshooting are in the [Reference](../README.md#reference). The three most used:
 
-- [Curve Editor](../06-curve-editor.md): pivots, throttle control, the context menu, and other operations not covered here
+- [Curve Editor](../06-curve-editor.md): throttle control, the context menu, and other operations not covered here
 - [Waveform Generation](../09-waveform-generation.md): waveform type details, generation from audio, generation from sections
 - [Shortcuts](../11-shortcuts.md): key bindings and customization

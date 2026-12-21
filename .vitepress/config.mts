@@ -7,7 +7,7 @@ const basics = [
   { file: 'basics/02-screen', ja: '2. 画面の構成', en: '2. Screen Layout' },
   { file: 'basics/03-playback', ja: '3. 再生と移動、ズーム', en: '3. Playback, Seeking & Zoom' },
   { file: 'basics/04-patterns', ja: '4. パターンを用意する', en: '4. Setting Up Patterns' },
-  { file: 'basics/05-sections', ja: '5. セクションを読む', en: '5. Reading Sections' },
+  { file: 'basics/05-scenes', ja: '5. 場面を決める', en: '5. Marking Scenes' },
   { file: 'basics/06-generate', ja: '6. 波形を生成する', en: '6. Generating Waveforms' },
   { file: 'basics/07-adjust', ja: '7. 手で調整する', en: '7. Adjusting by Hand' },
   { file: 'basics/08-preview', ja: '8. プレビューする', en: '8. Previewing' },

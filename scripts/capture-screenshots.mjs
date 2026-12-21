@@ -1,8 +1,9 @@
 // remix-editor-v2 documentation screenshot harness
-// usage: node capture.mjs --lang ja [--out <dir>] [--keep]
+// usage: node scripts/capture-screenshots.mjs --lang ja [--out <dir>] [--url <editor url>]
 import { chromium } from 'playwright'
 import { mkdirSync } from 'node:fs'
 import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 
 const argv = process.argv.slice(2)
 const arg = (name, def) => {
@@ -13,7 +14,7 @@ const LANG = arg('lang', 'ja')
 if (!['ja', 'en'].includes(LANG)) throw new Error('lang must be ja|en')
 const OUT =
   arg('out', null) ??
-  `D:/VSCodeProject/stremix-jp/remix-editor-docs/${LANG}/images`
+  fileURLToPath(new URL(`../${LANG}/images`, import.meta.url))
 const URL_ = arg('url', 'http://localhost:5173/')
 const HEADED = argv.includes('--headed')
 mkdirSync(OUT, { recursive: true })
@@ -145,6 +146,19 @@ function initScript(s) {
     })
   )
   localStorage.setItem(
+    'editor-settings',
+    JSON.stringify({
+      state: { general: { language: s.lang, theme: 'light', experimentalMode: false } },
+      version: 0,
+    })
+  )
+  localStorage.setItem('remix-editor-current-audio-id', s.audioId)
+}
+
+// The Sections panel only appears once section data exists. General users have
+// none, so every shot except 04 is taken without it.
+function addSections(s) {
+  localStorage.setItem(
     'editor-sections',
     JSON.stringify({
       state: {
@@ -156,14 +170,18 @@ function initScript(s) {
       version: 0,
     })
   )
+}
+
+function flattenPatterns(s) {
+  const p = s.patterns[0]
+  const flat = {
+    ...p,
+    points: [p.points[0], p.points[p.points.length - 1]].map((x) => ({ ...x, value: 0 })),
+  }
   localStorage.setItem(
-    'editor-settings',
-    JSON.stringify({
-      state: { general: { language: s.lang, theme: 'light', experimentalMode: false } },
-      version: 0,
-    })
+    'editor-patterns',
+    JSON.stringify({ state: { patterns: [flat], activePatternId: flat.id }, version: 0 })
   )
-  localStorage.setItem('remix-editor-current-audio-id', s.audioId)
 }
 
 // ---------------------------------------------------------------- audio seed
@@ -456,7 +474,7 @@ const page = await context.newPage()
 page.on('pageerror', (e) => console.log('  [pageerror]', e.message))
 
 console.log(`[${LANG}] loading ${URL_}`)
-await page.goto(URL_, { waitUntil: 'networkidle' })
+await page.goto(URL_, { waitUntil: 'load' })
 await page.waitForSelector('.dv-groupview', { timeout: 30000 })
 await page.waitForTimeout(1200)
 
@@ -464,7 +482,7 @@ console.log(`[${LANG}] seeding audio`)
 const size = await page.evaluate(seedAudio, [AUDIO_ID, MAX_TIME])
 console.log(`  wav ${(size / 1024 / 1024).toFixed(2)} MB`)
 
-await page.reload({ waitUntil: 'networkidle' })
+await page.reload({ waitUntil: 'load' })
 await page.waitForSelector('.dv-groupview')
 await page.waitForTimeout(2500) // waveform decode
 
@@ -500,9 +518,6 @@ await activateTab(page, t.patternList)
 // 03 curve editor
 await activateTab(page, t.curveCanvas)
 await shotGroup(page, t.curveCanvas, '03-curve-editor.png')
-
-// 04 section table
-await shotGroup(page, t.sectionTable, '04-section-panel.png')
 
 // 05 footer
 {
@@ -573,6 +588,44 @@ await shotGroup(page, t.waveformGenerator, '07-waveform-generator.png', 560)
     .click()
   await page.waitForTimeout(700)
   await shotFull(page, '12-shortcuts-settings.png')
+}
+
+// 13 pivots placed at scene boundaries, with the range between two of them selected.
+// Lesson 5 comes before any curve is drawn, so the pattern is still flat.
+{
+  await context.addInitScript(flattenPatterns, seed)
+  await page.reload({ waitUntil: 'load' })
+  await page.waitForSelector('.dv-groupview')
+  await page.waitForTimeout(2500)
+  await activateTab(page, t.curveCanvas)
+  const geo = await canvasGeo(page)
+  for (const time of [6, 18, 30, 42, 54]) {
+    await page.mouse.click(toScreen(geo, time, 0).x, geo.y + 15)
+    await page.keyboard.press('p')
+    await page.waitForTimeout(150)
+  }
+  // the playhead is on the last pivot: next wraps to 6s, then 18s
+  await page.keyboard.press('Shift+P')
+  await page.keyboard.press('Shift+P')
+  const a = toScreen(geo, 18, 18)
+  const b = toScreen(geo, 30, 18)
+  await page.keyboard.down('Shift')
+  await page.mouse.move(a.x, a.y)
+  await page.mouse.down()
+  await page.mouse.move(b.x, b.y, { steps: 10 })
+  await page.mouse.up()
+  await page.keyboard.up('Shift')
+  await page.waitForTimeout(400)
+  await shotGroup(page, t.curveCanvas, '13-pivots.png')
+}
+
+// 04 section table (last: from here on every load has section data)
+{
+  await context.addInitScript(addSections, seed)
+  await page.reload({ waitUntil: 'load' })
+  await page.waitForSelector('.dv-groupview')
+  await page.waitForTimeout(1500)
+  await shotGroup(page, t.sectionTable, '04-section-panel.png')
 }
 
 console.log(`[${LANG}] done -> ${OUT}`)
