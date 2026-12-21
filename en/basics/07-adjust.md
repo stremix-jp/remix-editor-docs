@@ -62,7 +62,7 @@ Select a single point and the **Properties** panel shows "Time (s)" and "Value" 
 - **Ctrl + Z**: undo
 - **Ctrl + Shift + Z**: redo
 
-Curve edits, section edits, and waveform generation all share one history. When in doubt, undo and try again.
+Curve edits, pivot operations, and waveform generation all share one history. When in doubt, undo and try again.
 
 ## Placing while playing (quick placement)
 

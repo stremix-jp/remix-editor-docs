@@ -48,6 +48,8 @@ There is also a **Settings** panel, which you open when you need it with **Edit 
 
 ![Settings Panel](./images/11-settings-panel.png)
 
+The **Sections** panel is not shown at first. It appears at the bottom of the screen when you load [section data](./08-sections.md).
+
 In the default layout, **Throttle Control** and **Waveform Library** are placed as tabs in the same group.
 
 ### Panel Header Actions

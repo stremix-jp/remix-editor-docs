@@ -72,4 +72,4 @@ Create every pattern the audio needs, and set the name, preferred device, and pr
 
 ## Next
 
-[5. Reading Sections](./05-sections.md)
+[5. Marking Scenes](./05-scenes.md)

@@ -4,8 +4,8 @@ Check that the curve matches the audio and that it does not ask the device for i
 
 ## Checking on screen
 
-1. Click the section row for the scene you want to check to cue it up
-2. Turn on loop in the footer and repeat that range
+1. In the curve editor, **Shift + drag** to select the scene you want to check
+2. Turn on loop in the footer and press "Play from Selection" to repeat that range
 3. If start / end timing is in question, drop the playback speed to 0.5x
 
 During playback the playhead in the curve editor shows the current position, and the **current value** appears under each pattern name in the Patterns panel.

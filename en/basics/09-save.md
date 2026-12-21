@@ -17,10 +17,6 @@ The file contains every pattern's settings and points, plus pivots. To continue 
 If any pattern has no preferred actuator, the message "Some patterns have no preferred actuator type" appears and nothing is saved. Go back to lesson 4 and set it.
 :::
 
-## Keeping section notes
-
-If you wrote notes in sections in lesson 5, the notes are not included in the Remix file. To keep them, download a CSV with **File > Export Section Data...**.
-
 ## What to do in this lesson
 
 Save your work so far and confirm the downloaded `.remix.json`.

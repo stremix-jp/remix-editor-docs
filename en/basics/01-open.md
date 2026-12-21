@@ -8,7 +8,7 @@ The Basics walks through **making a Remix for one audio file and saving it**, in
 | 2 | [Screen layout](./02-screen.md) |
 | 3 | [Playback, seeking & zoom](./03-playback.md) |
 | 4 | [Setting up patterns](./04-patterns.md) |
-| 5 | [Reading sections](./05-sections.md) |
+| 5 | [Marking scenes](./05-scenes.md) |
 | 6 | [Generating waveforms](./06-generate.md) |
 | 7 | [Adjusting by hand](./07-adjust.md) |
 | 8 | [Previewing](./08-preview.md) |
